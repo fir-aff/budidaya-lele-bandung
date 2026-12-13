@@ -1,11 +1,11 @@
-# Rencana Pengembangan Sistem Website — Budidaya Lele Sangkuriang Bandung (`familyfarm_bbdg`)
+# Rencana Pengembangan Sistem Website — Budidaya Lele Sangkuriang Bandung (`familyfarm_bdg`)
 
 Dokumen ini merangkum kebutuhan sistem hasil wawancara dengan pemilik peternakan serta arsitektur teknologi yang disepakati untuk prototipe website.
 
 ---
 
 ## 1. Profil Usaha (Hasil Wawancara)
-- **Nama Usaha (Google Maps):** Budidaya Lele Sangkuriang Bandung (`familyfarm_bbdg`)
+- **Nama Usaha (Google Maps):** Budidaya Lele Sangkuriang Bandung (`familyfarm_bdg`)
 - **Berdiri Sejak:** 2019 (skala industri rumahan, 16 kolam)
 - **Area Layanan Rutin:** Bandung dan sekitarnya (Bojongsoang, Baleendah, Margaahayu, Cibiru, Kota Bandung, Bandung Barat, Sumedang)
 - **Komoditas Utama:**
@@ -40,7 +40,7 @@ Dokumen ini merangkum kebutuhan sistem hasil wawancara dengan pemilik peternakan
 
 ## 4. Fitur yang Akan Dibangun
 1. **Halaman Utama (Publik):**
-   - Hero section dengan identitas *Budidaya Lele Sangkuriang Bandung (familyfarm_bbdg)*, tombol CTA ke **WhatsApp** & **Google Maps**.
+   - Hero section dengan identitas *Budidaya Lele Sangkuriang Bandung (familyfarm_bdg)*, tombol CTA ke **WhatsApp** & **Google Maps**.
    - **Live Stok Benih & Ikan:** Daftar ukuran (misal 3 cm, 4 cm, 5 cm, lele konsumsi/olahan), perkiraan jumlah stok/status (*Tersedia / Terbatas / Habis*), dan harga/satuan.
    - **Profil & Keunggulan Budidaya:** Penjelasan sertifikasi CPIB KKP, pakan resmi, pemijahan alami, kolam terbuka, dan sortir rutin 2 minggu.
    - **Galeri Foto Kolam & Sertifikat.**

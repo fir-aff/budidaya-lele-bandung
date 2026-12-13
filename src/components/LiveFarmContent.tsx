@@ -65,7 +65,7 @@ export async function LiveFarmContent() {
 
   const mainWaUrl = formatWhatsAppUrl(
     profile.whatsappNumber,
-    "Halo Pak, saya melihat informasi stok dari website Budidaya Lele Sangkuriang Bandung (familyfarm_bbdg). Saya ingin menanyakan ketersediaan benih/ikan."
+    "Halo Pak, saya melihat informasi stok dari website Budidaya Lele Sangkuriang Bandung (familyfarm_bdg). Saya ingin menanyakan ketersediaan benih/ikan."
   );
 
   const jsonLd = {
@@ -103,7 +103,7 @@ export async function LiveFarmContent() {
                 Lele Sangkuriang Bandung
               </p>
               <p className="truncate text-xs font-medium text-emerald-700">
-                familyfarm_bbdg • CPIB KKP
+                familyfarm_bdg • CPIB KKP
               </p>
             </div>
           </div>

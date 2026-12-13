@@ -194,7 +194,7 @@ export default function QuickStockUpdatePage() {
               <h1 className="text-sm font-bold text-slate-900">
                 Update Stok Cepat
               </h1>
-              <p className="text-xs text-slate-500">familyfarm_bbdg</p>
+              <p className="text-xs text-slate-500">familyfarm_bdg</p>
             </div>
           </div>
 

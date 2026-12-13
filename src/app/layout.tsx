@@ -19,14 +19,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default:
-      "Budidaya Lele Sangkuriang Bandung (familyfarm_bbdg) | Benih & Lele Bersertifikat CPIB",
+      "Budidaya Lele Sangkuriang Bandung (familyfarm_bdg) | Benih & Lele Bersertifikat CPIB",
     template: "%s | Budidaya Lele Sangkuriang Bandung",
   },
   description:
     "Jual benih lele sangkuriang, lele konsumsi, dan benih nila di Bandung (area Bojongsoang, Baleendah, Cibiru). Bersertifikat CPIB KKP, pakan pelet resmi, pemijahan alami, cek stok live sebelum datang.",
   keywords: [
     "Budidaya Lele Sangkuriang Bandung",
-    "familyfarm_bbdg",
+    "familyfarm_bdg",
     "jual benih lele bandung",
     "bibit lele sangkuriang bojongsoang",
     "peternak lele bandung",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title:
-      "Budidaya Lele Sangkuriang Bandung (familyfarm_bbdg) — Cek Stok Live",
+      "Budidaya Lele Sangkuriang Bandung (familyfarm_bdg) — Cek Stok Live",
     description:
       "Cek ketersediaan stok benih lele sangkuriang & nila secara live sebelum datang ke kolam. Bersertifikat CPIB KKP, pakan pelet resmi, dan ukuran seragam.",
     type: "website",

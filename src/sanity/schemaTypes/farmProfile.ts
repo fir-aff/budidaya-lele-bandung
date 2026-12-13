@@ -9,7 +9,7 @@ export const farmProfile = defineType({
       name: "name",
       title: "Nama Peternakan",
       type: "string",
-      initialValue: "Budidaya Lele Sangkuriang Bandung (familyfarm_bbdg)",
+      initialValue: "Budidaya Lele Sangkuriang Bandung (familyfarm_bdg)",
       validation: (Rule) => Rule.required(),
     }),
     defineField({

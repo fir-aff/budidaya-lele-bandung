@@ -34,7 +34,7 @@ export interface FarmProfile {
 }
 
 export const DEFAULT_FARM_PROFILE: FarmProfile = {
-  name: "Budidaya Lele Sangkuriang Bandung (familyfarm_bbdg)",
+  name: "Budidaya Lele Sangkuriang Bandung (familyfarm_bdg)",
   tagline:
     "Pembenihan & Pembesaran Lele Sangkuriang Bersertifikat CPIB KKP di Bandung",
   description:
